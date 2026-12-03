@@ -1,3 +1,15 @@
+> **This repository is archived.** Its MobilityDB cell draws a result only when a column has the
+> type `tgeompointseq`, which no MobilityDB release declares, so it draws none. Jupyter notebooks
+> are where SQL cells over MobilityDB run, with the result drawn beside them:
+>
+> - the notebooks of [MobilityDataScienceBookVol2](https://github.com/MobilityDB/MobilityDataScienceBookVol2),
+>   whose chapter 8 queries MobilityDB and MobilitySpark in JupySQL `%%sql` cells;
+> - the notebooks of [MobilityDataScienceBook](https://github.com/MobilityDB/MobilityDataScienceBook),
+>   which query MobilityDB from Python;
+> - the [JupyterLite notebook of MEOS.js-examples](https://github.com/MobilityDB/MEOS.js-examples/tree/main/jupyterlite),
+>   which runs MEOS in the browser with nothing to install.
+>
+> What follows is the README of the upstream project, [HVF/franchise](https://github.com/HVF/franchise).
 
 <p align="center">
   <a href="https://franchise.cloud/app">
